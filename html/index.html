@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>ChaloChale | Discover Your Next Adventure</title>
+        <meta name="description" content="ChaloChale is a premium travel and tourism portal. Explore custom packages, top destinations, and book your custom itinerary with ease." />
+        
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+            crossorigin="anonymous" />
+            
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+            integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer" />
+            
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+        
+        <link rel="stylesheet" href="../css/style.css" />
+    </head>
+    <body class="d-flex flex-column min-vh-100">
+        <header class="container-xxl px-0">
+            <nav class="navbar navbar-expand-lg navbar-dark navbar-custom fixed-top py-3">
+                <div class="container-xxl">
+                    <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html"> 
+                        <i class="fa-solid fa-plane-departure text-warning me-2"></i>ChaloChale 
+                    </a>
+
+                    <button
+                        class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#menu"
+                        aria-controls="menu"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="menu">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                            <li class="nav-item"><a class="nav-link" href="destinations.html">Destinations</a></li>
+                            <li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
+                            <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+                            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        </ul>
+                        <a href="login.html" class="btn btn-premium-secondary ms-lg-3">Login</a>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <div style="height: 75px;"></div>
+
+        <section class="hero-section d-flex align-items-center justify-content-center text-center">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8 col-md-10">
+                        <span class="section-tag animate__animated animate__fadeInDown">Adventure Awaits</span>
+                        <h1 class="hero-title animate__animated animate__zoomIn">Explore the World, One Journey at a Time</h1>
+                        <p class="hero-subtitle animate__animated animate__fadeInUp">Let us guide you to the most beautiful destinations and craft customized packages tailored just for you.</p>
+                        <div class="d-flex gap-3 justify-content-center animate__animated animate__fadeInUp">
+                            <a href="destinations.html" class="btn btn-premium-primary px-4 py-3">Explore Destinations</a>
+                            <a href="booking.html" class="btn btn-outline-light btn-lg px-4 py-2 border-2 rounded-3" style="font-size: 1rem; font-weight: 600;">Plan Trip</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container-xxl">
+            <div class="row justify-content-center">
+                <div class="col-lg-10 px-4">
+                    <div class="search-filter-card">
+                        <form action="booking.html" method="GET" class="row g-3 align-items-end">
+                            <div class="col-md-3">
+                                <label class="form-label fw-bold small text-muted"><i class="fa-solid fa-map-location-dot me-2 text-primary"></i>Destination</label>
+                                <select name="package" class="form-select form-control-custom">
+                                    <option value="" selected disabled>Where to?</option>
+                                    <option value="goa">Goa Beaches</option>
+                                    <option value="manali">Manali Hills</option>
+                                    <option value="kerala">Kerala Backwaters</option>
+                                    <option value="agra">Agra Heritage</option>
+                                </select>
+                            </div>
+                            <div class="col-md-3">
+                                <label class="form-label fw-bold small text-muted"><i class="fa-solid fa-calendar-days me-2 text-primary"></i>Travel Date</label>
+                                <input type="date" id="heroSearchDate" class="form-control form-control-custom" />
+                            </div>
+                            <div class="col-md-3">
+                                <label class="form-label fw-bold small text-muted"><i class="fa-solid fa-users me-2 text-primary"></i>Travelers</label>
+                                <input type="number" name="travelers" class="form-control form-control-custom" min="1" max="20" placeholder="1 Guest" />
+                            </div>
+                            <div class="col-md-3">
+                                <button type="submit" class="btn btn-premium-primary w-100 py-3 d-flex align-items-center justify-content-center">
+                                    <i class="fa-solid fa-magnifying-glass me-2"></i>Search Packages
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <main class="flex-grow-1 container-xxl py-5">
+            <section class="py-5">
+                <div class="container">
+                    <div class="row justify-content-center text-center mb-5">
+                        <div class="col-md-8">
+                            <span class="section-tag">Why ChaloChale</span>
+                            <h2 class="section-title">The Ultimate Travel Experience</h2>
+                            <p class="text-muted">We provide exceptional service, premium accommodations, and hand-crafted itineraries for an unforgettable vacation.</p>
+                        </div>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <div class="feature-box">
+                                <div class="feature-icon-wrapper">
+                                    <i class="fa-solid fa-hotel"></i>
+                                </div>
+                                <h4 class="fw-bold">Luxury Hotels</h4>
+                                <p class="text-muted mb-0">We partner with top-rated 5-star hotels and luxury resorts to ensure your stays are relaxing and comfortable.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="feature-box">
+                                <div class="feature-icon-wrapper">
+                                    <i class="fa-solid fa-shield-halved"></i>
+                                </div>
+                                <h4 class="fw-bold">Safe & Secure</h4>
+                                <p class="text-muted mb-0">Your safety is our top priority. We offer full travel insurance and secure, certified transport guides.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="feature-box">
+                                <div class="feature-icon-wrapper">
+                                    <i class="fa-solid fa-coins"></i>
+                                </div>
+                                <h4 class="fw-bold">Best Price Match</h4>
+                                <p class="text-muted mb-0">Get the best value for your budget. No hidden fees or charges, just clear and transparent pricing.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="py-5 bg-white rounded-4 shadow-sm border border-light px-4 my-5">
+                <div class="container">
+                    <div class="row align-items-end mb-5">
+                        <div class="col-md-8">
+                            <span class="section-tag">Top Destinations</span>
+                            <h2 class="section-title mb-md-0">Explore Trending Places</h2>
+                        </div>
+                        <div class="col-md-4 text-md-end">
+                            <a href="destinations.html" class="btn btn-premium-primary">View All Destinations</a>
+                        </div>
+                    </div>
+                    
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <div class="premium-card">
+                                <div class="card-img-wrapper">
+                                    <img src="../images/Goa Beach.jpg" alt="Goa Beach" />
+                                    <div class="card-badge"><i class="fa-solid fa-star text-warning me-1"></i>4.8</div>
+                                </div>
+                                <div class="card-body">
+                                    <h4 class="card-title">Sunny Goa Beaches</h4>
+                                    <p class="card-text">Bask in the sun, enjoy sandy shores, watersports, and the energetic nightlife of North Goa.</p>
+                                    <div class="card-meta d-flex justify-content-between align-items-center">
+                                        <span><i class="fa-solid fa-clock me-1"></i>5 Days</span>
+                                        <a href="booking.html?package=goa" class="btn btn-sm btn-premium-secondary">Book Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-4">
+                            <div class="premium-card">
+                                <div class="card-img-wrapper">
+                                    <img src="../images/Manali Hills.jpg" alt="Manali Snowy Hills" />
+                                    <div class="card-badge"><i class="fa-solid fa-star text-warning me-1"></i>4.9</div>
+                                </div>
+                                <div class="card-body">
+                                    <h4 class="card-title">Manali Valley Escape</h4>
+                                    <p class="card-text">Experience the majestic Himalayas, heavy snowfall at Solang Valley, and high-altitude adventures.</p>
+                                    <div class="card-meta d-flex justify-content-between align-items-center">
+                                        <span><i class="fa-solid fa-clock me-1"></i>6 Days</span>
+                                        <a href="booking.html?package=manali" class="btn btn-sm btn-premium-secondary">Book Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-4">
+                            <div class="premium-card">
+                                <div class="card-img-wrapper">
+                                    <img src="../images/Agra Taj Mahal.jpg" alt="Agra Taj Mahal" />
+                                    <div class="card-badge"><i class="fa-solid fa-star text-warning me-1"></i>4.7</div>
+                                </div>
+                                <div class="card-body">
+                                    <h4 class="card-title">Agra Taj Heritage</h4>
+                                    <p class="card-text">Witness one of the Wonders of the World, the Taj Mahal, and explore Mughal dynasty forts.</p>
+                                    <div class="card-meta d-flex justify-content-between align-items-center">
+                                        <span><i class="fa-solid fa-clock me-1"></i>3 Days</span>
+                                        <a href="booking.html?package=agra" class="btn btn-sm btn-premium-secondary">Book Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="py-5">
+                <div class="container">
+                    <div class="row justify-content-center text-center mb-5">
+                        <div class="col-md-8">
+                            <span class="section-tag">Reviews</span>
+                            <h2 class="section-title">What Our Guests Say</h2>
+                            <p class="text-muted">Listen to the stories of our wonderful clients who made memories of a lifetime with ChaloChale.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="testimonial-card">
+                                <p class="testimonial-quote">"Our family trip to Manali organized by ChaloChale was spectacular! The itinerary was smooth, the vehicle was premium, and our guide knew the best viewpoints. Totally recommended!"</p>
+                                <div class="d-flex align-items-center mt-4">
+                                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&h=150" class="testimonial-avatar me-3" alt="Client 1" />
+                                    <div>
+                                        <h5 class="fw-bold mb-0">Rohan Sharma</h5>
+                                        <span class="text-muted small">Mumbai, India</span>
+                                    </div>
+                                    <div class="ms-auto text-warning">
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="testimonial-card">
+                                <p class="testimonial-quote">"Booking our Goa Honeymoon package with ChaloChale was the best decision. We got the premium beach resort upgrade for an amazing price. The support was highly responsive."</p>
+                                <div class="d-flex align-items-center mt-4">
+                                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&h=150" class="testimonial-avatar me-3" alt="Client 2" />
+                                    <div>
+                                        <h5 class="fw-bold mb-0">Aditi Sen</h5>
+                                        <span class="text-muted small">Delhi, India</span>
+                                    </div>
+                                    <div class="ms-auto text-warning">
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="py-5 bg-dark text-white rounded-4 shadow-lg text-center px-4 my-5 position-relative overflow-hidden" style="background: linear-gradient(135deg, var(--dark) 0%, var(--dark-muted) 100%);">
+                <div class="position-absolute top-0 start-0 w-100 h-100 bg-pattern opacity-10"></div>
+                <div class="container py-4 position-relative z-2">
+                    <div class="row justify-content-center">
+                        <div class="col-lg-7">
+                            <h2 class="fw-bold mb-3">Join Our Newsletter</h2>
+                            <p class="text-light-50 mb-4 fs-5">Subscribe to receive exclusive travel discounts, destination guides, and special promotional offers directly in your inbox.</p>
+                            <form class="d-flex flex-column flex-sm-row gap-2 justify-content-center" onsubmit="event.preventDefault(); alert('Subscribed successfully!');">
+                                <input type="email" class="form-control rounded-3 py-3 px-4 border-0" placeholder="Enter your email address" required style="max-width: 400px;" />
+                                <button type="submit" class="btn btn-premium-secondary px-4 py-3">Subscribe Now</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer-custom text-white pt-5 pb-3 mt-auto">
+            <div class="container-xxl">
+                <div class="row px-3 g-4">
+                    <div class="col-lg-4 col-md-6 mb-3">
+                        <h5 class="fw-bold mb-4"><i class="fa-solid fa-plane-departure text-warning me-2"></i>ChaloChale</h5>
+                        <p class="text-white-50 small mb-4">Your trusted companion for planning unforgettable journeys. Explore destinations, book custom packages, and travel with ease.</p>
+                        <div class="d-flex gap-2">
+                            <a href="#" class="social-circle-btn"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" class="social-circle-btn"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="social-circle-btn"><i class="fa-brands fa-x-twitter"></i></a>
+                            <a href="#" class="social-circle-btn"><i class="fa-brands fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 mb-3">
+                        <h5 class="fw-bold mb-4">Quick Links</h5>
+                        <ul class="list-unstyled d-flex flex-column gap-2">
+                            <li><a href="index.html" class="text-white-50 text-decoration-none small">Home</a></li>
+                            <li><a href="about.html" class="text-white-50 text-decoration-none small">About Us</a></li>
+                            <li><a href="destinations.html" class="text-white-50 text-decoration-none small">Destinations</a></li>
+                            <li><a href="packages.html" class="text-white-50 text-decoration-none small">Packages</a></li>
+                            <li><a href="booking.html" class="text-white-50 text-decoration-none small">Booking Portal</a></li>
+                            <li><a href="contact.html" class="text-white-50 text-decoration-none small">Contact Info</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-4 col-md-12 mb-3">
+                        <h5 class="fw-bold mb-4">Contact Info</h5>
+                        <div class="d-flex flex-column gap-3 text-white-50 small">
+                            <p class="mb-0"><i class="fa-solid fa-envelope text-warning me-2"></i>support@chalochale.com</p>
+                            <p class="mb-0"><i class="fa-solid fa-phone text-warning me-2"></i>+91 98765 43210</p>
+                            <p class="mb-0"><i class="fa-solid fa-map-location-dot text-warning me-2"></i>101 Travel Plaza, Bandra West, Mumbai, MH, India</p>
+                        </div>
+                    </div>
+                </div>
+                <hr class="border-secondary my-4" />
+                <div class="row">
+                    <div class="col text-center">
+                        <p class="text-white-50 small mb-0">&copy; 2026 ChaloChale. All rights reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
+        
+        <script src="../js/script.js"></script>
+    </body>
+</html>

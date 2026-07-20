@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>ChaloChale | Account Gateway</title>
+        <meta name="description" content="Access your ChaloChale account. Sign in to view your bookings, customized itineraries, and travel discounts." />
+        
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+            crossorigin="anonymous" />
+            
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+            integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer" />
+            
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+        
+        <link rel="stylesheet" href="../css/style.css" />
+    </head>
+    <body class="d-flex flex-column min-vh-100">
+        <header class="container-xxl px-0">
+            <nav class="navbar navbar-expand-lg navbar-dark navbar-custom fixed-top py-3">
+                <div class="container-xxl">
+                    <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html"> 
+                        <i class="fa-solid fa-plane-departure text-warning me-2"></i>ChaloChale 
+                    </a>
+
+                    <button
+                        class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#menu"
+                        aria-controls="menu"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="menu">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                            <li class="nav-item"><a class="nav-link" href="destinations.html">Destinations</a></li>
+                            <li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
+                            <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+                            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        </ul>
+                        <a href="login.html" class="btn btn-premium-secondary ms-lg-3 active">Login</a>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <div style="height: 75px;"></div>
+
+        <main class="flex-grow-1 container d-flex align-items-center justify-content-center py-5">
+            <div class="row w-100 justify-content-center">
+                <div class="col-xl-5 col-lg-6 col-md-8 col-sm-10">
+                    <div class="card border-0 shadow-lg overflow-hidden rounded-4 bg-white animate__animated animate__zoomIn">
+                        <div class="d-flex border-bottom border-light text-center">
+                            <button id="loginTabBtn" class="login-tab-btn active flex-fill">Sign In</button>
+                            <button id="registerTabBtn" class="login-tab-btn flex-fill">Create Account</button>
+                        </div>
+                        
+                        <div class="card-body p-4 py-md-4 px-md-5">
+                            <div class="text-center mb-3">
+                                <h3 id="authFormTitle" class="fw-bold text-dark">Welcome Back</h3>
+                                <p class="text-muted small">Sign in to save and manage your travel bookings.</p>
+                            </div>
+                            
+                            <form id="loginFormElement" class="needs-validation" novalidate>
+                                <div class="form-floating-custom">
+                                    <input type="email" id="loginEmail" placeholder=" " required />
+                                    <label for="loginEmail">Email Address</label>
+                                    <div class="invalid-feedback">Please enter a valid email address.</div>
+                                </div>
+                                <div class="form-floating-custom">
+                                    <input type="password" id="loginPass" placeholder=" " required minlength="6" />
+                                    <label for="loginPass">Password</label>
+                                    <div class="invalid-feedback">Password must be at least 6 characters.</div>
+                                </div>
+                                
+                                <div class="d-flex justify-content-between align-items-center mb-3 small">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="rememberMe">
+                                        <label class="form-check-label text-muted" for="rememberMe">Remember me</label>
+                                    </div>
+                                    <a href="#" onclick="alert('Password reset link sent to your registered email!');" class="text-primary text-decoration-none">Forgot Password?</a>
+                                </div>
+                                
+                                <button type="submit" class="btn btn-premium-primary w-100 py-2 mb-3">Sign In</button>
+                            </form>
+                            
+                            <form id="registerFormElement" class="needs-validation" novalidate style="display: none;">
+                                <div class="form-floating-custom">
+                                    <input type="text" id="regName" placeholder=" " required />
+                                    <label for="regName">Full Name</label>
+                                    <div class="invalid-feedback">Please enter your name.</div>
+                                </div>
+                                <div class="form-floating-custom">
+                                    <input type="email" id="regEmail" placeholder=" " required />
+                                    <label for="regEmail">Email Address</label>
+                                    <div class="invalid-feedback">Please enter a valid email address.</div>
+                                </div>
+                                <div class="form-floating-custom">
+                                    <input type="password" id="regPass" placeholder=" " required minlength="6" />
+                                    <label for="regPass">Password (Min 6 chars)</label>
+                                    <div class="invalid-feedback">Password is too short.</div>
+                                </div>
+                                
+                                <div class="form-check mb-3 small">
+                                    <input class="form-check-input" type="checkbox" id="agreeTerms" required>
+                                    <label class="form-check-label text-muted" for="agreeTerms">I agree to ChaloChale terms and privacy guidelines</label>
+                                    <div class="invalid-feedback">You must agree before submitting.</div>
+                                </div>
+                                
+                                <button type="submit" class="btn btn-premium-primary w-100 py-2 mb-3">Create Account</button>
+                            </form>
+
+                            <div class="d-flex align-items-center my-3">
+                                <hr class="flex-grow-1 border-light" />
+                                <span class="mx-3 text-muted small uppercase">Or Continue With</span>
+                                <hr class="flex-grow-1 border-light" />
+                            </div>
+
+                            <div class="row g-2">
+                                <div class="col-6">
+                                    <button class="btn btn-outline-light text-dark w-100 py-2 rounded-3 border-light-subtle d-flex align-items-center justify-content-center gap-2" style="font-size: 0.9rem;" onclick="alert('Google Social Sign In connected successfully!');">
+                                        <i class="fa-brands fa-google text-danger"></i><span class="d-none d-md-inline">Google</span>
+                                    </button>
+                                </div>
+                                <div class="col-6">
+                                    <button class="btn btn-outline-light text-dark w-100 py-2 rounded-3 border-light-subtle d-flex align-items-center justify-content-center gap-2" style="font-size: 0.9rem;" onclick="alert('Facebook Social Sign In connected successfully!');">
+                                        <i class="fa-brands fa-facebook text-primary"></i><span class="d-none d-md-inline">Facebook</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer-custom text-white pt-5 pb-3 mt-auto">
+            <div class="container-xxl">
+                <div class="row px-3 g-4">
+                    <div class="col-lg-4 col-md-6 mb-3">
+                        <h5 class="fw-bold mb-4"><i class="fa-solid fa-plane-departure text-warning me-2"></i>ChaloChale</h5>
+                        <p class="text-white-50 small mb-4">Your trusted companion for planning unforgettable journeys. Explore destinations, book custom packages, and travel with ease.</p>
+                        <div class="d-flex gap-2">
+                            <a href="#" class="social-circle-btn"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" class="social-circle-btn"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="social-circle-btn"><i class="fa-brands fa-x-twitter"></i></a>
+                            <a href="#" class="social-circle-btn"><i class="fa-brands fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 mb-3">
+                        <h5 class="fw-bold mb-4">Quick Links</h5>
+                        <ul class="list-unstyled d-flex flex-column gap-2">
+                            <li><a href="index.html" class="text-white-50 text-decoration-none small">Home</a></li>
+                            <li><a href="about.html" class="text-white-50 text-decoration-none small">About Us</a></li>
+                            <li><a href="destinations.html" class="text-white-50 text-decoration-none small">Destinations</a></li>
+                            <li><a href="packages.html" class="text-white-50 text-decoration-none small">Packages</a></li>
+                            <li><a href="booking.html" class="text-white-50 text-decoration-none small">Booking Portal</a></li>
+                            <li><a href="contact.html" class="text-white-50 text-decoration-none small">Contact Info</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-4 col-md-12 mb-3">
+                        <h5 class="fw-bold mb-4">Contact Info</h5>
+                        <div class="d-flex flex-column gap-3 text-white-50 small">
+                            <p class="mb-0"><i class="fa-solid fa-envelope text-warning me-2"></i>support@chalochale.com</p>
+                            <p class="mb-0"><i class="fa-solid fa-phone text-warning me-2"></i>+91 98765 43210</p>
+                            <p class="mb-0"><i class="fa-solid fa-map-location-dot text-warning me-2"></i>101 Travel Plaza, Bandra West, Mumbai, MH, India</p>
+                        </div>
+                    </div>
+                </div>
+                <hr class="border-secondary my-4" />
+                <div class="row">
+                    <div class="col text-center">
+                        <p class="text-white-50 small mb-0">&copy; 2026 ChaloChale. All rights reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
+        
+        <script src="../js/script.js"></script>
+    </body>
+</html>

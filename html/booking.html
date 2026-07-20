@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>ChaloChale | Book Your Trip</title>
+        <meta name="description" content="Calculate and book your custom travel packages with ChaloChale. Use our real-time calculator for flights, stays, and tour guides." />
+        
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+            crossorigin="anonymous" />
+            
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+            integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer" />
+            
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+        
+        <link rel="stylesheet" href="../css/style.css" />
+    </head>
+    <body class="d-flex flex-column min-vh-100">
+        <header class="container-xxl px-0">
+            <nav class="navbar navbar-expand-lg navbar-dark navbar-custom fixed-top py-3">
+                <div class="container-xxl">
+                    <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html"> 
+                        <i class="fa-solid fa-plane-departure text-warning me-2"></i>ChaloChale 
+                    </a>
+
+                    <button
+                        class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#menu"
+                        aria-controls="menu"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="menu">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                            <li class="nav-item"><a class="nav-link" href="destinations.html">Destinations</a></li>
+                            <li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
+                            <li class="nav-item"><a class="nav-link active" href="booking.html">Booking</a></li>
+                            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        </ul>
+                        <a href="login.html" class="btn btn-premium-secondary ms-lg-3">Login</a>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <div style="height: 75px;"></div>
+
+        <section class="py-5 text-white" style="background: linear-gradient(135deg, var(--dark) 0%, var(--dark-muted) 100%); margin-bottom: 3rem; border-bottom-left-radius: 30px; border-bottom-right-radius: 30px;">
+            <div class="container text-center py-4">
+                <span class="section-tag animate__animated animate__fadeInDown">Fast & Secure</span>
+                <h1 class="fw-bold display-4 mb-2 animate__animated animate__zoomIn">Book Your Journey</h1>
+                <p class="text-white-50 fs-5 mb-0 animate__animated animate__fadeInUp">Customize your inclusions and see your pricing dynamically updated.</p>
+            </div>
+        </section>
+
+        <main class="flex-grow-1 container-xxl py-3" id="bookingMainContent">
+            <div class="row mb-5 justify-content-center">
+                <div class="col-lg-8">
+                    <div class="row g-2">
+                        <div class="col-4 step-item active">
+                            <div class="step-number">1</div>
+                            <span class="small fw-semibold text-dark">Select Details</span>
+                        </div>
+                        <div class="col-4 step-item">
+                            <div class="step-number">2</div>
+                            <span class="small fw-semibold text-muted">Verification</span>
+                        </div>
+                        <div class="col-4 step-item">
+                            <div class="step-number">3</div>
+                            <span class="small fw-semibold text-muted">Confirmation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4 mb-5">
+                <div class="col-lg-7">
+                    <div class="card border-0 shadow-sm p-4 rounded-4 bg-white">
+                        <h3 class="fw-bold mb-4 text-dark"><i class="fa-solid fa-file-pen text-primary me-2"></i>Personal & Trip Details</h3>
+                        <form id="bookingForm" class="needs-validation" novalidate>
+                            <div class="row g-3">
+                                <div class="col-12">
+                                    <div class="form-floating-custom">
+                                        <select id="packageSelect" required class="form-select">
+                                            <option value="" selected disabled></option>
+                                            <option value="goa">Goa Golden Beach Tour (₹15,999/- per person)</option>
+                                            <option value="manali">Manali Alpine Adventure (₹18,499/- per person)</option>
+                                            <option value="kerala">Kerala Deluxe Backwater (₹12,999/- per person)</option>
+                                            <option value="agra">Agra Taj Mahal Heritage (₹9,999/- per person)</option>
+                                        </select>
+                                        <label for="packageSelect">Choose Destination Package</label>
+                                        <div class="invalid-feedback">Please choose a package to proceed.</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6">
+                                    <div class="form-floating-custom">
+                                        <input type="text" id="fullName" placeholder=" " required />
+                                        <label for="fullName">Full Name</label>
+                                        <div class="invalid-feedback">Full name is required.</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6">
+                                    <div class="form-floating-custom">
+                                        <input type="email" id="emailAddr" placeholder=" " required />
+                                        <label for="emailAddr">Email Address</label>
+                                        <div class="invalid-feedback">Enter a valid email address.</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6">
+                                    <div class="form-floating-custom">
+                                        <input type="tel" id="phoneNum" placeholder=" " required pattern="[0-9]{10}" />
+                                        <label for="phoneNum">Phone Number (10-digits)</label>
+                                        <div class="invalid-feedback">Please enter a valid 10-digit number.</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-3 col-6">
+                                    <div class="form-floating-custom">
+                                        <input type="number" id="travelersCount" min="1" max="25" value="1" required />
+                                        <label for="travelersCount">Guests</label>
+                                        <div class="invalid-feedback">Guests between 1 and 25.</div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-3 col-6">
+                                    <div class="form-floating-custom">
+                                        <input type="date" id="travelDate" required placeholder=" " />
+                                        <label for="travelDate">Departure Date</label>
+                                        <div class="invalid-feedback">Please select a date.</div>
+                                    </div>
+                                </div>
+
+                                <div class="col-12 mt-4">
+                                    <h5 class="fw-bold mb-3 text-dark">Add-on Services (Optional)</h5>
+                                    <div class="d-flex flex-column gap-2">
+                                        <div class="form-check p-3 border border-light rounded-3 bg-light d-flex align-items-center">
+                                            <input class="form-check-input addon-checkbox ms-1 me-3" type="checkbox" value="999" data-price-type="per-person" id="addonInsurance">
+                                            <label class="form-check-label w-100" for="addonInsurance">
+                                                <div class="d-flex justify-content-between">
+                                                    <div>
+                                                        <strong class="text-dark d-block">Travel Health Insurance</strong>
+                                                        <small class="text-muted">Includes luggage loss, medical cover & trip cancellation backup</small>
+                                                    </div>
+                                                    <span class="fw-bold text-primary">₹999 / person</span>
+                                                </div>
+                                            </label>
+                                        </div>
+
+                                        <div class="form-check p-3 border border-light rounded-3 bg-light d-flex align-items-center">
+                                            <input class="form-check-input addon-checkbox ms-1 me-3" type="checkbox" value="2500" data-price-type="flat" id="addonGuide">
+                                            <label class="form-check-label w-100" for="addonGuide">
+                                                <div class="d-flex justify-content-between">
+                                                    <div>
+                                                        <strong class="text-dark d-block">Private Local Tour Guide</strong>
+                                                        <small class="text-muted">Dedicated certified guide speaking your preferred language</small>
+                                                    </div>
+                                                    <span class="fw-bold text-primary">₹2,500 flat</span>
+                                                </div>
+                                            </label>
+                                        </div>
+
+                                        <div class="form-check p-3 border border-light rounded-3 bg-light d-flex align-items-center">
+                                            <input class="form-check-input addon-checkbox ms-1 me-3" type="checkbox" value="4000" data-price-type="flat" id="addonHotel">
+                                            <label class="form-check-label w-100" for="addonHotel">
+                                                <div class="d-flex justify-content-between">
+                                                    <div>
+                                                        <strong class="text-dark d-block">5-Star Luxury Hotel Upgrade</strong>
+                                                        <small class="text-muted">Upgrade standard 4-star suite to sea-view/valley-view luxury suite</small>
+                                                    </div>
+                                                    <span class="fw-bold text-primary">₹4,000 flat</span>
+                                                </div>
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-12 mt-4 text-end">
+                                    <button type="submit" class="btn btn-premium-primary px-5 py-3">Proceed to Confirm</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="col-lg-5">
+                    <div class="card border-0 shadow-lg p-4 rounded-4 text-white position-sticky" style="background: linear-gradient(135deg, var(--dark) 0%, var(--dark-muted) 100%); top: 100px;">
+                        <h4 class="fw-bold mb-4 d-flex justify-content-between align-items-center">
+                            <span>Booking Calculator</span>
+                            <i class="fa-solid fa-calculator text-warning"></i>
+                        </h4>
+                        
+                        <div class="d-flex flex-column gap-3 mb-4">
+                            <div class="d-flex justify-content-between border-bottom border-secondary pb-2">
+                                <span class="text-white-50">Package Chosen</span>
+                                <strong id="calcPackageName" class="text-warning">None</strong>
+                            </div>
+                            <div class="d-flex justify-content-between border-bottom border-secondary pb-2">
+                                <span class="text-white-50">Base Price Rate</span>
+                                <strong id="calcBasePrice">₹0</strong>
+                            </div>
+                            <div class="d-flex justify-content-between border-bottom border-secondary pb-2">
+                                <span class="text-white-50">Number of Guests</span>
+                                <strong id="calcTravelers">0</strong>
+                            </div>
+                            <div class="d-flex justify-content-between border-bottom border-secondary pb-2">
+                                <span class="text-white-50">Optional Addons</span>
+                                <strong id="calcAddons">₹0</strong>
+                            </div>
+                        </div>
+
+                        <div class="bg-dark p-4 rounded-3 text-center mb-2">
+                            <span class="text-white-50 small uppercase d-block mb-1">Estimated Total Price (Incl. taxes)</span>
+                            <h2 id="calcTotal" class="fw-extrabold text-success mb-0" style="font-family: var(--font-primary);">₹0</h2>
+                        </div>
+                        <p class="text-white-50 small text-center mb-0"><i class="fa-solid fa-circle-info me-1"></i>Final pricing is computed instantly. No hidden fees.</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer-custom text-white pt-5 pb-3 mt-auto">
+            <div class="container-xxl">
+                <div class="row px-3 g-4">
+                    <div class="col-lg-4 col-md-6 mb-3">
+                        <h5 class="fw-bold mb-4"><i class="fa-solid fa-plane-departure text-warning me-2"></i>ChaloChale</h5>
+                        <p class="text-white-50 small mb-4">Your trusted companion for planning unforgettable journeys. Explore destinations, book custom packages, and travel with ease.</p>
+                        <div class="d-flex gap-2">
+                            <a href="#" class="social-circle-btn"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" class="social-circle-btn"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="social-circle-btn"><i class="fa-brands fa-x-twitter"></i></a>
+                            <a href="#" class="social-circle-btn"><i class="fa-brands fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 mb-3">
+                        <h5 class="fw-bold mb-4">Quick Links</h5>
+                        <ul class="list-unstyled d-flex flex-column gap-2">
+                            <li><a href="index.html" class="text-white-50 text-decoration-none small">Home</a></li>
+                            <li><a href="about.html" class="text-white-50 text-decoration-none small">About Us</a></li>
+                            <li><a href="destinations.html" class="text-white-50 text-decoration-none small">Destinations</a></li>
+                            <li><a href="packages.html" class="text-white-50 text-decoration-none small">Packages</a></li>
+                            <li><a href="booking.html" class="text-white-50 text-decoration-none small">Booking Portal</a></li>
+                            <li><a href="contact.html" class="text-white-50 text-decoration-none small">Contact Info</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-4 col-md-12 mb-3">
+                        <h5 class="fw-bold mb-4">Contact Info</h5>
+                        <div class="d-flex flex-column gap-3 text-white-50 small">
+                            <p class="mb-0"><i class="fa-solid fa-envelope text-warning me-2"></i>support@chalochale.com</p>
+                            <p class="mb-0"><i class="fa-solid fa-phone text-warning me-2"></i>+91 98765 43210</p>
+                            <p class="mb-0"><i class="fa-solid fa-map-location-dot text-warning me-2"></i>101 Travel Plaza, Bandra West, Mumbai, MH, India</p>
+                        </div>
+                    </div>
+                </div>
+                <hr class="border-secondary my-4" />
+                <div class="row">
+                    <div class="col text-center">
+                        <p class="text-white-50 small mb-0">&copy; 2026 ChaloChale. All rights reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
+        
+        <script src="../js/script.js"></script>
+    </body>
+</html>

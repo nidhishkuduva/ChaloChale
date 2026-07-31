@@ -42,14 +42,13 @@ chalochale/
 │   ├── Manali Hills.jpg      # Destination card asset
 │   └── travel_hero.png       # Hero banner background asset
 │
-├── html/
-│   ├── index.html            # Homepage (Hero, Search Bar, Features, Top Destinations, Reviews)
-│   ├── about.html            # About Us (Story, Key Milestones, Team Members)
-│   ├── destinations.html     # Destinations Catalog (Category Filter & Interactive Modals)
-│   ├── packages.html         # Holiday Packages (Package Breakdown & Inclusions)
-│   ├── booking.html          # Trip Reservation (Form & Dynamic Price Calculator)
-│   ├── contact.html          # Support & Contact (Office Details, Contact Form, Google Map)
-│   └── login.html            # User Portal (Tabbed Sign In / Registration)
+├── index.html                # Homepage (Hero, Search Bar, Features, Top Destinations, Reviews)
+├── about.html                # About Us (Story, Key Milestones, Team Members)
+├── destinations.html         # Destinations Catalog (Category Filter & Interactive Modals)
+├── packages.html             # Holiday Packages (Package Breakdown & Inclusions)
+├── booking.html              # Trip Reservation (Form & Dynamic Price Calculator)
+├── contact.html              # Support & Contact (Office Details, Contact Form, Google Map)
+├── login.html                # User Portal (Tabbed Sign In / Registration)
 │
 └── README.md                 # Project documentation
 ```
